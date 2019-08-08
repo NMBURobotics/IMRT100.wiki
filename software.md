@@ -1,5 +1,17 @@
 Eksempelkode finner du [her](https://github.com/NMBURobotics/IMRT100/tree/master/raspi).
 
+## Python
+Grunnleggende Python-eksempler finner du i [basic_python_examples.py](https://github.com/NMBURobotics/IMRT100/blob/master/raspi/basic_python_examples.py)
+
+## Send kommandoer til robotens motorer
+todo
+
+## Les av robotens avstandssensorer
+todo
+
+## Selvkjørende robot
+todo
+
 ## Fjernstyrt robot
 Raspberry Pi 3 modell B-maskinen på IMRT-roboten kommer med Bluetooth out-of-the-box, altså kan du, for eksempel, pare telefonen din med roboten. I dette kurset skal vi bruke [Blue Dot](https://bluedot.readthedocs.io/en/latest/index.html) til å fjernstyre roboten. Her har vi laget en kort tutorial for å komme i gang med Blue Dot.
 
