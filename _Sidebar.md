@@ -5,7 +5,7 @@
     * [Leksjon 3 - Raspberry Pi](https://github.com/NMBURobotics/IMRT100/wiki/)
 
 * Prosjektoppgave
-    * [Project description](https://github.com/NMBURobotics/IMRT100/wiki/Project-description)
+    * [Prosjektbeskrivelse](https://github.com/NMBURobotics/IMRT100/wiki/Project-description)
     * [Mekaniske komponenter](https://github.com/NMBURobotics/IMRT100/wiki/mechanics)
     * [Elektronikk](https://github.com/NMBURobotics/IMRT100/wiki/)
     * [Programvare](https://github.com/NMBURobotics/IMRT100/wiki/)
