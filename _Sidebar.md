@@ -1,10 +1,11 @@
 * [Home](https://github.com/NMBURobotics/IMRT100/wiki/)
 * Tutorials
-    * [Lesson 1 - Basic electronics](https://github.com/NMBURobotics/IMRT100/wiki/)
-    * [Lesson 2 - Raspberry Pi](https://github.com/NMBURobotics/IMRT100/wiki/)
-    * [Lesson 3 - Mechanical design](https://github.com/NMBURobotics/IMRT100/wiki/)
-* Robot project
+    * [Leksjon 1 - Mekanisk design](https://github.com/NMBURobotics/IMRT100/wiki/)
+    * [Leksjon 2 - Grunnleggende elektronikk](https://github.com/NMBURobotics/IMRT100/wiki/)
+    * [Leksjon 3 - Raspberry Pi](https://github.com/NMBURobotics/IMRT100/wiki/)
+
+* Prosjektoppgave
     * [Project description](https://github.com/NMBURobotics/IMRT100/wiki/Project-description)
-    * [Mechanics](https://github.com/NMBURobotics/IMRT100/wiki/mechanics)
-    * [Electronics](https://github.com/NMBURobotics/IMRT100/wiki/)
-    * [Programming](https://github.com/NMBURobotics/IMRT100/wiki/)
+    * [Mekaniske komponenter](https://github.com/NMBURobotics/IMRT100/wiki/mechanics)
+    * [Elektronikk](https://github.com/NMBURobotics/IMRT100/wiki/)
+    * [Programvare](https://github.com/NMBURobotics/IMRT100/wiki/)
