@@ -12,6 +12,9 @@ Til tross for at det kanskje er noen blant dere som sitter på relevant erfaring
 Kursets hovedmål er du skal bli kjent med robotikklinjen, med forelesere og medstudenter. Tanken er at du skal ha en fin og artig start på studietilværelsen her ved NMBU.
 
 
+![picture](https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/imrt100_real.JPG)
+
+
 ## Prosjektoppgave
 Du skal sammen med gruppen din bygge og programmere en mobil robot.
 
