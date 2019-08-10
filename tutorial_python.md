@@ -49,7 +49,7 @@ Her er annet eksempelprogram som printer resultatet av ulike matematiske operasj
 print("5+2=", 5+2)        # Addisjon
 print("5-2=", 5-2)        # Subtraksjon
 print("5*2=", 5*2)        # Multiplikasjon
-print("5/2=", 5/2)        # Divisjon med heltall vil resultere i et heltall
+print("5/2=", 5/2)        # Divisjon med heltall vil resultere i et heltall i Python2, desimaltall i Python3
 print("5.0/2=", 5.0/2)    # Divisjon hvor minst ett tall er et desimaltall, vil resultere i et desimaltall
 print("5**2=", 5**2)      # Potens
 print("5.//2", 5.//2)     # Divisjon med nedrunning (resulterer i heltall)
