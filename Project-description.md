@@ -28,5 +28,4 @@ Roboten skal:
 Mot slutten av kurset vil det kåres vinnere i følgende kategorier
 * Raskeste selvkjørende robot gjennom labyrint
 * Raskeste fjernstyrte robot gjennom labyrint
-* Beste mekaniske oppgradering
 * Beste konsept
