@@ -1,4 +1,5 @@
-* [Home](https://github.com/NMBURobotics/IMRT100/wiki/)
+* [Hjem](https://github.com/NMBURobotics/IMRT100/wiki/)
+* [Plan](https://github.com/NMBURobotics/IMRT100/wiki/Timeplan)
 * Tutorials
     * [1 - Mekanisk design](https://github.com/NMBURobotics/IMRT100/wiki/tutorial_mechanics)
     * [2 - Grunnleggende elektronikk](https://github.com/NMBURobotics/IMRT100/wiki/tutorial_electronics)
