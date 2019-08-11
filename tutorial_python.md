@@ -1,6 +1,6 @@
 # Kom i gang med Python
 
-I dette kurset skal vi kode i [Python](https://www.python.org/). Python er et populært [skriptprogrammeringsspråk](https://no.wikipedia.org/wiki/Skriptspr%C3%A5k) som brukes mye innen robotikk. Språket er også brukt i de fleste av REALTEKs programmeringskurs, og er å finne på de fleste (alle?) datasalene på NMBU. Du kan også laste ned Python på din egen maskin, det er gratis. Har du Linux eller Mac, har du mest sannsynlig allerede Python installert.
+I dette kurset skal vi kode i [Python](https://www.python.org/). Python er et populært [skriptprogrammeringsspråk](https://no.wikipedia.org/wiki/Skriptspr%C3%A5k) som brukes mye innen robotikk. Språket brukes også i de fleste av REALTEKs programmeringskurs, og er å finne på de fleste (alle?) datasalene på NMBU. Du kan også laste ned Python på din egen maskin, det er gratis. Har du Linux eller Mac, har du mest sannsynlig allerede Python installert.
 
 Under følger en guide for å hjelpe deg i gang.
 
