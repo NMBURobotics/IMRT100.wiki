@@ -72,4 +72,115 @@ input_number = float(input_number_string)
 output_number = input_number + 2
 print("I added 2 to your number. The result is", output_number)
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## If-test
+Vi bruker en if-test når vi ønsker å kjøre en bit med kode kun om en eller flere gitte betingelse er oppfylt. Et eksempel kan være å informere bruker hvis (og bare hvis) batterinivået på roboten vår er under en spesifisert terskel. I Python kan dette for eksempel se slik ut:
+
+```python
+if low_battery:
+    print("Battery level is low")
+
+print("I am a robot")
 ```
+
+I dette eksempelet er `battery_low` en boolsk variabel, det vil si at verdien til variabelen enten er `True` eller `False`. I Python bruker vi innrykk for å definere hvilke linjer med kode som skal kjøres om betingelsen for if-testen er oppfylt. I eksempelet over ser vi at teksten `"Battery level is low"` kun skrives ut til bruker om `low_battery` er `True`, men teksten `"I am a robot"` printes ut uavhengig av om `low_battery` er `True` eller `False`. I mange andre språk, som for eksempel C++ eller Java ville kode tilhørende en if-test vært definert ved at den hadde vært på innsiden av spesialtegn som for eksempel `{ code goes here }`.
+
+I eksempelet under har vi et heltall `user_guess`. Vi vil gi ulike tilbakemeldinger til bruker avhengig av verdien til dette tallet. Om vi ønsker å teste for andre betingelser i tilfellet hvor betingelsen i den opprinnelige if-testen ikke er oppfylt, kan vi gjøre dette med `elif` (else if). Vi kan ha så mange `elif`-tester vi vil, men disse vil kun bli sjekket om betingelsen i den opprinnelige if-testen, og eventuelle tidligere elif-tester, ikke er oppfylt. Til sist kan vi velge å legge til `else`. Koden tilhørende `else` kjøres i tilfellet hvor ingen if- eller elif-tester, har oppfylte betingelser.
+
+```python
+secret_number = 4
+user_guess = int(input("Guess a number between 1-10: "))
+
+if (user_guess == secret_number):
+    print("You guessed the secret number!")
+    
+elif user_guess < 1 or 10 < user_guess:
+    print("Your guess is outside the legal range.")
+    
+else:
+    print("That wasn't the secret number. Better luck next time!")
+```
+
+Legg merke til at vi bruker to likhetstegn '==' når vi sjekker om to variabler har samme verdi. Krokodilletegn `<` og `>` brukes for å sjekke om et verdien til en variabel er mindre enn og større enn verdien til en annen variabel. Her er en komplett liste. 
+
+```python
+==	# Equal	                    x == y	
+!=	# Not equal	            x != y	
+>	# Greater than	            x > y	
+<	# Less than	            x < y	
+>=	# Greater than or equal to  x >= y	
+<=	# Less than or equal to     x <= y
+```
+
+Når vi bruker operatorene over, vil resultatet være enten `True` eller `False`. Vi kan bruke logiske operatorer for å binde sammen flere tester, eller til å snu resultatet av en test.
+
+```python
+if not full_battery:
+    print("Battery is not full")
+```
+
+Hvis `full_battery` er false, er `not full_battery` `true`, altså er betingelsen til if-testen oppfylt og tekst printes ut til pruker.
+
+i `secret_number`-eksempelet brukte vi `or` for at betingelsen for (el)if-testen skulle evalueres til `True` enten om `user_guess` var lavere eller høyere enn tillat. Tilsvarende kan vi bruke `and` når vi krever at flere betingelser skal være oppfylt for at uttrykket skal evalueres til `True`. 
+
+
+# FOR LOOP
+print("\nNow we'll take a look at a for loop") 
+
+# This is a for loop.
+# Our example will print "Hello world" followed by the value of i 10 times.
+# i starts out as 0, and is incremented by 1 for each run through the loop.
+for i in range(10):
+    print("Hello world", i)
+
+
+
+
+# WHILE LOOP
+print("\nNow we'll take a look at a while loop")
+
+# A while loop will execute as long as a condition holds true
+# In this the loop will continue executing as long as the variable talking_to_user is True
+# Inside the example loop, we request input from the user, then we print the input back to the shell.
+# This is repeated until the user inputs "stop". If the user types "stop"
+# we change the variable talking_to_user from True to False, and we will exit the loop
+
+talking_to_user = True
+
+while (talking_to_user):
+    user_input = input('Type "stop" to stop: ')
+    if user_input == "stop":
+        talking_to_user = False
+    else:
+        print('You wrote "' + user_input + '"')
+
+
+
+## Import modules
+# Here we import a module that we will need
+# Modules are files that contain Python definitions and statements
+# Think of them like different toolboxes
+# Here we import a module called time.
+import time
+
+
+
+# TIME
+print("Now we will wait for 6 seconds")
+time.sleep(6)
+print("Done waiting")
