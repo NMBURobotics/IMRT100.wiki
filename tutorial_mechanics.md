@@ -14,12 +14,16 @@ Vi har laget noen videoer som viser noen av de viktigste funksjonene i Solidwork
 
 
 ## Øvingsoppgaver
-Her har vi laget noen målsatte tegninger. Prøv å tegne delen i 3D i Solidworks.
+Her har vi laget noen målsatte tegninger. Prøv å tegne delen i 3D i Solidworks!
 
-<enkel extrude-basert>
+* enkel extrude-basert spacer
 
-<enkel revolve-baser>
+* enkel revolve-basert spacer
 
-<lasersverd>
+* enkel bunnplate
+
+* medium hjul
+
+* vanskelig lasersverd
 
 
