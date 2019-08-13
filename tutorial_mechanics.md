@@ -4,15 +4,22 @@ I IMRT100 skal vi prøve oss på litt mekanisk design. Vi skal ikke gå i dybden
 Vi har laget noen videoer som viser noen av de viktigste funksjonene i Solidworks
 
 ## Topplate til IMRT100-robot
-[![Topplate]()](https://www.youtube.com/watch?v=VdkaSWBuTqU&feature=youtu.be)
+[<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/topplate.JPG" alt="drawing" height="300"/>](https://www.youtube.com/watch?v=VdkaSWBuTqU&feature=youtu.be)
+<br>
+<br>
+
 
 ## Hjulaksel til IMRT 100-robot
 
 [<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/motor_shaft.JPG" alt="drawing" height="300"/>](https://www.youtube.com/watch?v=AUfg7BZszkc&feature=youtu.be)
+<br>
+<br>
 
 ## Enkoderdisk til IMRT 100-robot
 
 [<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/encoder_disc.JPG" alt="drawing" height="300"/>](https://www.youtube.com/watch?v=J633eMx-pBg&feature=youtu.be)
+<br>
+<br>
 
 ## Sammenstilling av hjulaksling og enkoderdisk
 
@@ -28,6 +35,8 @@ Her har vi laget noen målsatte tegninger. Prøv å tegne delen i 3D i Solidwork
 [Tegning](https://github.com/NMBURobotics/IMRT100/wiki/files/drawings/1_spacer_plate.PDF)
 
 [Løsningsforslag](https://github.com/NMBURobotics/IMRT100/wiki/files/cad/1_spacer_plate.SLDPRT)
+<br>
+<br>
 
 ## Spacer mellom plater, IMRT100-robot
 <img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/2_frame_spacer_crop.jpg" alt="drawing" height="300"/>
@@ -35,6 +44,8 @@ Her har vi laget noen målsatte tegninger. Prøv å tegne delen i 3D i Solidwork
 [Tegning](https://github.com/NMBURobotics/IMRT100/wiki/files/drawings/2_frame_spacer.PDF)
 
 [Løsningsforslag](https://github.com/NMBURobotics/IMRT100/wiki/files/cad/2_frame_spacer.SLDPRT)
+<br>
+<br>
 
 ## Aksel
 <img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/3_shaft_crop.jpg" alt="drawing" height="300"/>
@@ -42,6 +53,8 @@ Her har vi laget noen målsatte tegninger. Prøv å tegne delen i 3D i Solidwork
 [Tegning](https://github.com/NMBURobotics/IMRT100/wiki/files/drawings/3_shaft.PDF)
 
 [Løsningsforslag](https://github.com/NMBURobotics/IMRT100/wiki/files/cad/3_shaft.SLDPRT)
+<br>
+<br>
 
 ## Stjernekrig (vrien)
 <img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/4_lightsaber.jpg" alt="drawing" height="300"/>
@@ -49,7 +62,8 @@ Her har vi laget noen målsatte tegninger. Prøv å tegne delen i 3D i Solidwork
 [Tegning](https://github.com/NMBURobotics/IMRT100/wiki/files/drawings/4_lightsaber.PDF)
 
 [Løsningsforslag](https://github.com/NMBURobotics/IMRT100/wiki/files/cad/4_lightsaber.SLDPRT)
-
+<br>
+<br>
 
 
 
