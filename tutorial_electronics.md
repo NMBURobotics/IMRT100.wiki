@@ -1,2 +1,2 @@
 ## Strøm og spenning
-PDF av presentasjon
+Forelesningsslides vil bli lagt ut
