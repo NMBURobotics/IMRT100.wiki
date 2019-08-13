@@ -1,23 +1,25 @@
 # Kom i gang med Solidworks
+
 I IMRT100 skal vi prøve oss på litt mekanisk design. Vi skal ikke gå i dybden, men lære nok til å kunne gjøre små modifikasjoner av deler vi skal produsere til IMRT-robotene våre.
 
 Vi har laget noen videoer som viser noen av de viktigste funksjonene i Solidworks
 
 ## Topplate til IMRT100-robot
-[<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/topplate.JPG" alt="drawing" height="300"/>](https://www.youtube.com/watch?v=VdkaSWBuTqU&feature=youtu.be)
+
+[<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/topplate.JPG" alt="drawing" height="300"/>](https://youtu.be/jsd4mmnCXgk)
 <br>
 <br>
 
 
 ## Hjulaksel til IMRT 100-robot
 
-[<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/motor_shaft.JPG" alt="drawing" height="300"/>](https://www.youtube.com/watch?v=AUfg7BZszkc&feature=youtu.be)
+[<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/motor_shaft.JPG" alt="drawing" height="300"/>](https://youtu.be/8Ay7SW-jX0k)
 <br>
 <br>
 
 ## Enkoderdisk til IMRT 100-robot
 
-[<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/encoder_disc.JPG" alt="drawing" height="300"/>](https://www.youtube.com/watch?v=J633eMx-pBg&feature=youtu.be)
+[<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/encoder_disc.JPG" alt="drawing" height="300"/>](https://youtu.be/HNfjuNIKYso)
 <br>
 <br>
 
