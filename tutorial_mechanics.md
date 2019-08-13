@@ -1,29 +1,55 @@
-## Kom i gang med Solidworks
+# Kom i gang med Solidworks
 I IMRT100 skal vi prøve oss på litt mekanisk design. Vi skal ikke gå i dybden, men lære nok til å kunne gjøre små modifikasjoner av deler vi skal produsere til IMRT-robotene våre.
 
 Vi har laget noen videoer som viser noen av de viktigste funksjonene i Solidworks
 
+## Topplate til IMRT100-robot
 [![Topplate]()](https://www.youtube.com/watch?v=VdkaSWBuTqU&feature=youtu.be)
 
-[![Hjulaksel]()](https://www.youtube.com/watch?v=AUfg7BZszkc&feature=youtu.be)
+## Hjulaksel til IMRT 100-robot
 
-[![Enkoderdisk]()](https://www.youtube.com/watch?v=J633eMx-pBg&feature=youtu.be)
+[<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/motor_shaft.JPG" alt="drawing" height="300"/>](https://www.youtube.com/watch?v=AUfg7BZszkc&feature=youtu.be)
 
-[![Sammenstilling]()](https://youtu.be/JugzPVAxF64)
+## Enkoderdisk til IMRT 100-robot
+
+[<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/encoder_disc.JPG" alt="drawing" height="300"/>](https://www.youtube.com/watch?v=J633eMx-pBg&feature=youtu.be)
+
+## Sammenstilling av hjulaksling og enkoderdisk
+
+[<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/assembly.JPG" alt="drawing" height="300"/>](https://youtu.be/JugzPVAxF64)
 
 
-
-## Øvingsoppgaver
+# Øvingsoppgaver
 Her har vi laget noen målsatte tegninger. Prøv å tegne delen i 3D i Solidworks!
 
-* enkel extrude-basert spacer
+## Spacer til casterhjul, IMRT100-robot
+<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/1_spacer_plate_crop.jpg" alt="drawing" height="300"/>
 
-* enkel revolve-basert spacer
+[Tegning](https://github.com/NMBURobotics/IMRT100/wiki/files/drawings/1_spacer_plate.PDF)
 
-* enkel bunnplate
+[Løsningsforslag](https://github.com/NMBURobotics/IMRT100/wiki/files/cad/1_spacer_plate.SLDPRT)
 
-* medium hjul
+## Spacer mellom plater, IMRT100-robot
+<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/2_frame_spacer_crop.jpg" alt="drawing" height="300"/>
 
-* vanskelig lasersverd
+[Tegning](https://github.com/NMBURobotics/IMRT100/wiki/files/drawings/2_frame_spacer.PDF)
+
+[Løsningsforslag](https://github.com/NMBURobotics/IMRT100/wiki/files/cad/2_frame_spacer.SLDPRT)
+
+## Aksel
+<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/3_shaft_crop.jpg" alt="drawing" height="300"/>
+
+[Tegning](https://github.com/NMBURobotics/IMRT100/wiki/files/drawings/3_shaft.PDF)
+
+[Løsningsforslag](https://github.com/NMBURobotics/IMRT100/wiki/files/cad/3_shaft.SLDPRT)
+
+## Stjernekrig (vrien)
+<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/4_lightsaber.jpg" alt="drawing" height="300"/>
+
+[Tegning](https://github.com/NMBURobotics/IMRT100/wiki/files/drawings/4_lightsaber.PDF)
+
+[Løsningsforslag](https://github.com/NMBURobotics/IMRT100/wiki/files/cad/4_lightsaber.SLDPRT)
+
+
 
 
