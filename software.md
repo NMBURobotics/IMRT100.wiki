@@ -3,6 +3,9 @@ Eksempelkode finner du [her](https://github.com/NMBURobotics/IMRT100/tree/master
 ## Python
 Grunnleggende Python-eksempler finner du i [basic_python_examples.py](https://github.com/NMBURobotics/IMRT100/blob/master/raspi/basic_python_examples.py)
 
+
+Mer vil legges ut senere
+<!--
 ## Send kommandoer til robotens motorer
 todo
 
@@ -24,3 +27,6 @@ Nå er du klar til å pare telefon og robot.
 * På din Raspberry: kjør pythonskriptet [imrt_robot_teleop_example.py](https://github.com/NMBURobotics/IMRT100/blob/master/raspi/imrt_robot_teleop_example.py)
 * På din telefon: start Blue Dot-appen og velg Raspberry-enheten fra listen
 * Gratulerer, du er nå klar til å kjøre. Send kommandoer ved å trykke på den blå dotten på telefonen din
+)
+
+-->
