@@ -19,13 +19,14 @@ Skriv linjen ovenfor i skriptet ditt. print-kommandoen brukes for å skrive til 
 ## Kommentarer
 Når du skriver kode, kan det noen ganger være greit å legge til forklarende tekst, eller "kommentarer". I Python ser kommentarer slik ut:
 
-```Python
-# Dette er en enkeltlinjekommentar
+```python
+# This is a single-line comment
 
 """
-Dette er
-en kommentar som kan gå over flere
-linjer
+This is
+a multi-line
+comment
+
 """
 ```
 Kommentarer ignoreres av tolkingsprogrammet som tolker koden din når du kjører programmet (f.eks trykker `Run Module`). Kjører du eksempelet over, skjer derfor ingenting. Som en hovedregel er det lurt å skrive den faktiske koden så lesbar som mulig, og begrense bruken av kommentarer til et minimum.
@@ -139,48 +140,3 @@ Hvis `full_battery` er false, er `not full_battery` `true`, altså er betingelse
 i `secret_number`-eksempelet brukte vi `or` for at betingelsen for (el)if-testen skulle evalueres til `True` enten om `user_guess` var lavere eller høyere enn tillat. Tilsvarende kan vi bruke `and` når vi krever at flere betingelser skal være oppfylt for at uttrykket skal evalueres til `True`. 
 
 
-# FOR LOOP
-print("\nNow we'll take a look at a for loop") 
-
-# This is a for loop.
-# Our example will print "Hello world" followed by the value of i 10 times.
-# i starts out as 0, and is incremented by 1 for each run through the loop.
-for i in range(10):
-    print("Hello world", i)
-
-
-
-
-# WHILE LOOP
-print("\nNow we'll take a look at a while loop")
-
-# A while loop will execute as long as a condition holds true
-# In this the loop will continue executing as long as the variable talking_to_user is True
-# Inside the example loop, we request input from the user, then we print the input back to the shell.
-# This is repeated until the user inputs "stop". If the user types "stop"
-# we change the variable talking_to_user from True to False, and we will exit the loop
-
-talking_to_user = True
-
-while (talking_to_user):
-    user_input = input('Type "stop" to stop: ')
-    if user_input == "stop":
-        talking_to_user = False
-    else:
-        print('You wrote "' + user_input + '"')
-
-
-
-## Import modules
-# Here we import a module that we will need
-# Modules are files that contain Python definitions and statements
-# Think of them like different toolboxes
-# Here we import a module called time.
-import time
-
-
-
-# TIME
-print("Now we will wait for 6 seconds")
-time.sleep(6)
-print("Done waiting")
