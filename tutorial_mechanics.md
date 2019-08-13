@@ -59,7 +59,7 @@ Her har vi laget noen målsatte tegninger. Prøv å tegne delen i 3D i Solidwork
 <br>
 
 ## Stjernekrig (vrien)
-<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/4_lightsaber.jpg" alt="drawing" height="400"/>
+<img src="https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/4_lightsaber.jpg" alt="drawing" height="300"/>
 
 [Tegning](https://github.com/NMBURobotics/IMRT100/wiki/files/drawings/4_lightsaber.PDF)
 
