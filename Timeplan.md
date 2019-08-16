@@ -1,3 +1,6 @@
+Plater som skal laserkuttes skal sendes til [Mikkel](https://www.nmbu.no/ans/mikkel.danielsen) i DXF-format innen mandag, 19/8 kl. 10.15. Dere behøver ikke å sende umodifiserte plater.
+
+
 ## Plan for IMRT100-prosjekt
 
 Dette er en tentativ plan som fortløpende tilpasses etter behov
