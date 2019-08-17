@@ -2,8 +2,8 @@
 * [Plan](https://github.com/NMBURobotics/IMRT100/wiki/Timeplan)
 * Tutorials
     * [1 - Mekanisk design](https://github.com/NMBURobotics/IMRT100/wiki/tutorial_mechanics)
-    * [2 - Grunnleggende elektronikk](https://github.com/NMBURobotics/IMRT100/wiki/tutorial_electronics)
-    * [3 - Kom i gang med Python](https://github.com/NMBURobotics/IMRT100/wiki/tutorial_python)
+    * [2 - Kom i gang med Python](https://github.com/NMBURobotics/IMRT100/wiki/tutorial_python)
+    * [3 - Grunnleggende elektronikk](https://github.com/NMBURobotics/IMRT100/wiki/tutorial_electronics)
     * [4 - Kom i gang med Raspberry Pi](https://github.com/NMBURobotics/IMRT100/wiki/tutorial_raspi)
 
 * Prosjektoppgave
