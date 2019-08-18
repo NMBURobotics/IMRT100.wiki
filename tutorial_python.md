@@ -237,7 +237,7 @@ Skriv et program som genererer et tilfeldig heltall mellom 1 og 100 som brukeren
 Skriv et program som tar inn et tall fra brukeren, og sier i fra om tallet går opp i 3 (er delbart uten rest).
 
 ### Oppgave 8
-Lag et "stein, saks, papir"-spill. Du velger selv om du vil lage et spill hvor to brukere spiller mot hverandre, eller om du lager et spill hvor én bruker spiller mot PC-en.
+Lag et "stein, saks, papir"-spill. Du velger selv om du vil lage et spill hvor to brukere spiller mot hverandre, eller om du lager et spill hvor én bruker spiller mot PC-en. Etter hvert spill skal programmet informere om hvem som vant, eller om resultatet var uavgjort.
 
 ### Oppgave 9
 Bruker tenke på et tall mellom 1 og 100. Deretter skal PC-en prøve å gjette det hemmelige tallet. Etter hvert mislykkede forsøk på å gjette tallet, skal bruker svare enten "lower" eller "higher". Svaret skal gjøre det lettere for PC-en å gjette riktig på neste forsøk. Når PC-en til slutt gjetter det riktige tallet, svarer bruker "correct" og programmet avsluttes.
