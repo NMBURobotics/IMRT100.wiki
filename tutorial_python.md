@@ -231,7 +231,13 @@ Skriv et program som spør om brukerens alder, og som regner ut hvilket år bruk
 Skriv et program hvor en bruker får tre forsøk på å gjette et hemmelig ord. Før brukerens første forsøk på å gjette det hemmelige ordet, skal brukeren få et hint. Etter det skal brukeren få ett nytt hint for hvert gale svar.
 
 ### Oppgave 6
-Skriv et program som tar inn et tall fra brukeren, og sier i fra om tallet går opp i 3 (er delbart uten rest).
+Skriv et program som genererer et tilfeldig heltall mellom 1 og 100 som brukeren skal gjette. For hvert gale svar, skal programmet ditt informere bruker om det hemmelige tallet er større eller mindre enn det som ble gjettet. Bruker får så mange forsøk som trengs for å gjette tallet. Det hemmelige tallet skal ikke endre seg underveis.
 
 ### Oppgave 7
+Skriv et program som tar inn et tall fra brukeren, og sier i fra om tallet går opp i 3 (er delbart uten rest).
+
+### Oppgave 8
 Lag et "stein, saks, papir"-spill. Du velger selv om du vil lage et spill hvor to brukere spiller mot hverandre, eller om du lager et spill hvor én bruker spiller mot PC-en.
+
+### Oppgave 9
+Bruker tenke på et tall mellom 1 og 100. Deretter skal PC-en prøve å gjette det hemmelige tallet. Etter hvert mislykkede forsøk på å gjette tallet, skal bruker svare enten "lower" eller "higher". Svaret skal gjøre det lettere for PC-en å gjette riktig på neste forsøk. Når PC-en til slutt gjetter det riktige tallet, svarer bruker "correct" og programmet avsluttes.
