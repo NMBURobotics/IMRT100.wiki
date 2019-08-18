@@ -1,3 +1,5 @@
+I forelesning skal vi bruke [trinket.io](https://trinket.io/python3) sin online editor.
+
 # Kom i gang med Python
 
 I dette kurset skal vi kode i [Python](https://www.python.org/). Python er et populært [skriptprogrammeringsspråk](https://no.wikipedia.org/wiki/Skriptspr%C3%A5k) som brukes innen mange fagområder, inkludert robotikk. Språket brukes også i de fleste av REALTEKs programmeringskurs, og er å finne på de fleste datasalene på NMBU. Du kan også laste ned Python på din egen maskin, det er gratis. Har du Linux eller Mac, har du mest sannsynlig allerede Python installert.
@@ -144,13 +146,13 @@ i `secret_number`-eksempelet brukte vi `or` for at betingelsen for (el)if-testen
 Her er noen eksempler du kan kjøre:
 
 ```python
-print("Ture or True =", True or True)
-print("Ture or False =", True or False)
-print("False or False =", False or False)
+print("Ture or True =", True or True)        # True
+print("Ture or False =", True or False)      # True
+print("False or False =", False or False)    # False
 
-print("Ture and True =", True and True)
-print("Ture and False =", True and False)
-print("False and False =", False and False)
+print("Ture and True =", True and True)      # True
+print("Ture and False =", True and False)    # False
+print("False and False =", False and False)  # False
 ```
 
 
@@ -164,7 +166,7 @@ for i in range(14):
 
 Innrykk definerer hvilke linjer med kode som hører til for-løkken. 
 
-Når vi bruker en for-løkke i Python, itererer vi egentlig over en liste. `range(4)` returnerer listen `[0,1,2,3]` når vi skriver `for i in range(4):` vil først `i` ta verdien til første element i listen (`0`) og koden i løkken kjøres. Deretter vil `i` ta verdien til andre element i listen (`1`) før koden kjøres på ny. Slik fortsetter det til vi har jobbet oss gjennom listen.
+Når vi bruker en for-løkke i Python, itererer vi egentlig over en spesiell type liste. `range(4)` returnerer listen `[0,1,2,3]` når vi skriver `for i in range(4):` vil først `i` ta verdien til første element i listen (`0`) og koden i løkken kjøres. Deretter vil `i` ta verdien til andre element i listen (`1`) før koden kjøres på ny. Slik fortsetter det til vi har jobbet oss gjennom listen. Andre språk 
 
 
 
