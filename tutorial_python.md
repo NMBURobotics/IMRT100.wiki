@@ -61,6 +61,30 @@ print("5.//2", 5.//2)     # Divisjon med nedrunning (resulterer i heltall)
 print("5. % 2", 5. % 2)   # Modulo (rest etter divisjon)
 ```
 
+Eksempelet under viser hvordan vi kan bruke lister. I eksempelet har vi en liste med heltall. Vi kunne også brukt strenger, boolske variabler osv.
+
+```python
+my_number_list [2,4,6,1,8]
+print(my_number_list[0])       # Prints first element in list
+print(my_number_list[1])       # Prints second element in list
+print(my_number_list[-1])      # Prints last element in list
+print(len(my_number_list))     # Prints length of list
+```
+
+## Import
+En modul er en fil med Python-kode. Vi kan importere moduler og benytte oss av innholdet. Her er et eksempel hvor vi benytter oss av kode fra modulene `random` og `time`.
+
+```python
+import random
+import time
+
+print(random.random())        # Prints a random float number between 0 and 1
+time.sleep(2)                 # Pauses execution for 2 seconds
+print(random.randint(0,100))  # Prints a random integer between 0 and 100
+time.sleep(4)                 # Pauses execution for 4 seconds
+print(time.gmtime().tm_mon)   # Prints current month
+```
+
 ## Input fra bruker
 Eksempelet under spør bruker om input via konsoll. Det brukeren skriver, lagres her i variabelen "input_text". Programmet bruker deretter denne variabelen når den lager et svar til brukeren, "output_text". Dette svaret printes så til konsoll.
 
@@ -166,8 +190,12 @@ for i in range(14):
 
 Innrykk definerer hvilke linjer med kode som hører til for-løkken. 
 
-Når vi bruker en for-løkke i Python, itererer vi egentlig over en spesiell type liste. `range(4)` returnerer listen `[0,1,2,3]` når vi skriver `for i in range(4):` vil først `i` ta verdien til første element i listen (`0`) og koden i løkken kjøres. Deretter vil `i` ta verdien til andre element i listen (`1`) før koden kjøres på ny. Slik fortsetter det til vi har jobbet oss gjennom listen. Andre språk 
+I eksempelet under vil `i` først ha verdien `4`, deretter vi verdien øke med `2` for hver iterasjon gjennom løkken. Vi itererer gjennom løkken så lenge `i` er mindre enn `10`.
 
+```python
+for i in range(4, 10, 2):
+    print(i)
+```
 
 
 ## While-løkke
