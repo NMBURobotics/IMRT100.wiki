@@ -1,8 +1,10 @@
 # Kom i gang med Python
 
-I dette kurset skal vi kode i [Python](https://www.python.org/). Python er et populært [skriptprogrammeringsspråk](https://no.wikipedia.org/wiki/Skriptspr%C3%A5k) som brukes mye innen robotikk. Språket brukes også i de fleste av REALTEKs programmeringskurs, og er å finne på de fleste (alle?) datasalene på NMBU. Du kan også laste ned Python på din egen maskin, det er gratis. Har du Linux eller Mac, har du mest sannsynlig allerede Python installert.
+I dette kurset skal vi kode i [Python](https://www.python.org/). Python er et populært [skriptprogrammeringsspråk](https://no.wikipedia.org/wiki/Skriptspr%C3%A5k) som brukes innen mange fagområder, inkludert robotikk. Språket brukes også i de fleste av REALTEKs programmeringskurs, og er å finne på de fleste datasalene på NMBU. Du kan også laste ned Python på din egen maskin, det er gratis. Har du Linux eller Mac, har du mest sannsynlig allerede Python installert.
 
-Under følger en guide for å hjelpe deg i gang.
+Eksempler fra forelesning, finner du [her](https://github.com/NMBURobotics/IMRT100/tree/master/python/basics).
+
+I guiden under bruker vi [IDLE](https://docs.python.org/3/library/idle.html), men du kan også bruke en annen IDE (Integrated Development Environment). [Her](https://repl.it/repls/IckySaneHacks) er for eksempel en online editor du kan bruke. 
 
 ## Hello world!
 Åpne IDLE, og velg `file->new`. Et nytt vindu dukker opp. Dette er skriptet ditt. Her skal du kode.
@@ -99,9 +101,9 @@ if low_battery:
 print("I am a robot")
 ```
 
-I dette eksempelet er `battery_low` en boolsk variabel, det vil si at verdien til variabelen enten er `True` eller `False`. I Python bruker vi innrykk for å definere hvilke linjer med kode som skal kjøres om betingelsen for if-testen er oppfylt. I eksempelet over ser vi at teksten `"Battery level is low"` kun skrives ut til bruker om `low_battery` er `True`, men teksten `"I am a robot"` printes ut uavhengig av om `low_battery` er `True` eller `False`. I mange andre språk, som for eksempel C++ eller Java ville kode tilhørende en if-test vært definert ved at den hadde vært på innsiden av spesialtegn som for eksempel `{ code goes here }`.
+I dette eksempelet er `battery_low` en boolsk variabel, det vil si at verdien til variabelen enten er `True` eller `False`. I Python bruker vi innrykk for å definere hvilke linjer med kode som skal kjøres om betingelsen for if-testen er oppfylt. I eksempelet over ser vi at teksten `"Battery level is low"` kun skrives ut til bruker om `low_battery` er `True`, men teksten `"I am a robot"` printes ut uavhengig av om `low_battery` er `True` eller `False`. I mange andre språk, som for eksempel C++ eller Java, ville kode tilhørende en if-test vært definert ved at den hadde vært på innsiden av spesialtegn som for eksempel `{ code goes here }`.
 
-I eksempelet under har vi et heltall `user_guess`. Vi vil gi ulike tilbakemeldinger til bruker avhengig av verdien til dette tallet. Om vi ønsker å teste for andre betingelser i tilfellet hvor betingelsen i den opprinnelige if-testen ikke er oppfylt, kan vi gjøre dette med `elif` (else if). Vi kan ha så mange `elif`-tester vi vil, men disse vil kun bli sjekket om betingelsen i den opprinnelige if-testen, og eventuelle tidligere elif-tester, ikke er oppfylt. Til sist kan vi velge å legge til `else`. Koden tilhørende `else` kjøres i tilfellet hvor ingen if- eller elif-tester, har oppfylte betingelser.
+I eksempelet under har vi et heltall `user_guess`. Vi vil gi ulike tilbakemeldinger til bruker avhengig av verdien til dette tallet. Om vi ønsker å teste for andre betingelser i tilfellet hvor betingelsen i den opprinnelige if-testen ikke er oppfylt, kan vi gjøre dette med `elif` (else if). Vi kan ha så mange `elif`-tester vi vil, men disse vil kun bli sjekket om betingelsen i den opprinnelige if-testen, og eventuelle tidligere elif-tester, ikke er oppfylt. Til sist kan vi velge å legge til `else`. Koden tilhørende `else` kjøres i tilfellet hvor ingen if- eller elif-tester, har blitt evaluert til `True`.
 
 ```python
 secret_number = 4
@@ -117,7 +119,7 @@ else:
     print("That wasn't the secret number. Better luck next time!")
 ```
 
-Legg merke til at vi bruker to likhetstegn '==' når vi sjekker om to variabler har samme verdi. Krokodilletegn `<` og `>` brukes for å sjekke om et verdien til en variabel er mindre enn og større enn verdien til en annen variabel. Her er en komplett liste. 
+Legg merke til at vi bruker to likhetstegn `==` når vi sjekker om to variabler har samme verdi. Krokodilletegn `<` og `>` brukes for å sjekke om et verdien til en variabel er mindre enn og større enn verdien til en annen variabel. Her er en komplett liste. 
 
 ```python
 ==	# Equal	                    x == y	
@@ -137,6 +139,44 @@ if not full_battery:
 
 Hvis `full_battery` er false, er `not full_battery` `true`, altså er betingelsen til if-testen oppfylt og tekst printes ut til pruker.
 
-i `secret_number`-eksempelet brukte vi `or` for at betingelsen for (el)if-testen skulle evalueres til `True` enten om `user_guess` var lavere eller høyere enn tillat. Tilsvarende kan vi bruke `and` når vi krever at flere betingelser skal være oppfylt for at uttrykket skal evalueres til `True`. 
+i `secret_number`-eksempelet brukte vi `or` for at betingelsen for (el)if-testen skulle evalueres til `True` enten om `user_guess` var lavere eller høyere enn tillat. Tilsvarende kan vi bruke `and` når vi krever at flere betingelser skal være oppfylt for at uttrykket skal evalueres til `True`.
+
+Her er noen eksempler du kan kjøre:
+
+```python
+print("Ture or True =", True or True)
+print("Ture or False =", True or False)
+print("False or False =", False or False)
+
+print("Ture and True =", True and True)
+print("Ture and False =", True and False)
+print("False and False =", False and False)
+```
 
 
+## For-løkke
+For-løkker brukes når man ønsker å kjøre en bit kode et gitt antall ganger. I eksempelet under vil tellevariabelen `i` skrives til konsoll 14 ganger. Første gang `i` skrives ut, er verdien `0`, deretter øker `i` med `1` for hver runde gjennom løkken.
+
+```python
+for i in range(14):
+    print(i)
+```
+
+Innrykk definerer hvilke linjer med kode som hører til for-løkken. 
+
+Når vi bruker en for-løkke i Python, itererer vi egentlig over en liste. `range(4)` returnerer listen `[0,1,2,3]` når vi skriver `for i in range(4):` vil først `i` ta verdien til første element i listen (`0`) og koden i løkken kjøres. Deretter vil `i` ta verdien til andre element i listen (`1`) før koden kjøres på ny. Slik fortsetter det til vi har jobbet oss gjennom listen.
+
+
+
+## While-løkke
+
+En while-løkke brukes når vi ønsker å gjenta en bit kode så lenge et uttrykk evalueres til `True`. I eksempelet under tildeler vi variabelen `n` tilfeldige verdier mellom `0` og `100`. Deretter skriver vi verdien av `n` til konsollen. Dette gjentas frem til `n` tar verdien `8`. Da evalueres uttrykket i while-løkken til `False`, og vi hopper ut av løkken.
+
+```python
+import random
+
+n = 0
+while n != 8:
+    n = random.randint(0, 100)
+    print(n)
+```
