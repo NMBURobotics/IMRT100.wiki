@@ -4,7 +4,7 @@ I dette kurset skal vi kode i [Python](https://www.python.org/). Python er et po
 
 Eksempler fra forelesning, finner du [her](https://github.com/NMBURobotics/IMRT100/tree/master/python/basics).
 
-I guiden under bruker vi [IDLE](https://docs.python.org/3/library/idle.html), men du kan også bruke en annen IDE (Integrated Development Environment). [Her](https://repl.it/repls/IckySaneHacks) er for eksempel en online editor du kan bruke. 
+I guiden under bruker vi [IDLE](https://docs.python.org/3/library/idle.html), men du kan også bruke en annen IDE (Integrated Development Environment). [Her](https://trinket.io/python3) er for eksempel en online editor du kan bruke. 
 
 ## Hello world!
 Åpne IDLE, og velg `file->new`. Et nytt vindu dukker opp. Dette er skriptet ditt. Her skal du kode.
