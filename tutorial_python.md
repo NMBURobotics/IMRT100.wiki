@@ -30,7 +30,6 @@ Når du skriver kode, kan det noen ganger være greit å legge til forklarende t
 This is
 a multi-line
 comment
-
 """
 ```
 Kommentarer ignoreres av tolkingsprogrammet som tolker koden din når du kjører programmet (f.eks trykker `Run Module`). Kjører du eksempelet over, skjer derfor ingenting. Som en hovedregel er det lurt å skrive den faktiske koden så lesbar som mulig, og begrense bruken av kommentarer til et minimum.
@@ -210,3 +209,29 @@ while n != 8:
     n = random.randint(0, 100)
     print(n)
 ```
+
+
+# Øvingsoppgaver
+
+Her er noen øvingsoppgaver du kan bryne deg på.
+
+### Oppgave 1
+Skriv et program som skriver ut alle heltall i intervallet fra og med 0 til og med 99 til konsoll.
+
+### Oppgave 2
+Skriv et program som tar inn to tall fra bruker, og skriver ut summen av disse til konsoll.
+
+### Oppgave 3
+Skriv et program som skriver ut alle partall som befinner seg i intervallet 1 til 100 til konsoll.
+
+### Oppgave 4
+Skriv et program som spør om brukerens alder, og som regner ut hvilket år brukeren blir 100 år gammel.
+
+### Oppgave 5
+Skriv et program hvor en bruker får tre forsøk på å gjette et hemmelig ord. Før brukerens første forsøk på å gjette det hemmelige ordet, skal brukeren få et hint. Etter det skal brukeren få ett nytt hint for hvert gale svar.
+
+### Oppgave 6
+Skriv et program som tar inn et tall fra brukeren, og sier i fra om tallet går opp i 3 (er delbart uten rest).
+
+### Oppgave 7
+Lag et "stein, saks, papir"-spill. Du velger selv om du vil lage et spill hvor to brukere spiller mot hverandre, eller om du lager et spill hvor én bruker spiller mot PC-en.
