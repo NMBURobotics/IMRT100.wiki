@@ -59,8 +59,8 @@ print("5**2=", 5**2)      # Potens
 print("5.//2", 5.//2)     # Divisjon med nedrunning (resulterer i heltall)
 print("5. % 2", 5. % 2)   # Modulo (rest etter divisjon)
 ```
-
-Eksempelet under viser hvordan vi kan bruke lister. I eksempelet har vi en liste med heltall. Vi kunne også brukt strenger, boolske variabler osv.
+## Lister
+En liste er en ordnet samling med objekter. Eksempelet under viser hvordan vi kan bruke lister. I eksempelet har vi en liste med heltall. Vi kunne også brukt strenger, boolske variabler osv.
 
 ```python
 my_number_list [2,4,6,1,8]
@@ -69,6 +69,41 @@ print(my_number_list[1])       # Prints second element in list
 print(my_number_list[-1])      # Prints last element in list
 print(len(my_number_list))     # Prints length of list
 ```
+
+Det er også fullt mulig å ha ulike typer objekter i samme liste, som strenger, tall og andre lister osv.
+```python
+mixed_list = [1, "this is some text", True, [1,2,3,4], -9.99]
+```
+Eksempelet under viser hvordan du henter ut et element i en liste, og også hvordan du endrer et element i en liste
+```python
+animals = ["horse", "cat", "bird", "unicorn"]
+print(animals[0])                                # Prints "horse"
+animals[1] = "fly"                               # Replaces "cat" with "fly"
+```
+
+Om du vil legge til ett element på slutten av listen:
+```python
+cities = ["Bergen", "Oslo", "Stavanger"]
+cities.append("Kautokeino")
+print(cities)
+```
+
+Om du vil legge en liste til en annen liste
+```python
+cities = ["Bergen", "Oslo", "Stavanger"]
+more_cities = ["Kautokeino", "Ski"]
+cities.extend(more_cities)
+print(cities)
+```
+
+Om du vil lage en ny liste av de tre første elementene i en annen liste:
+```python
+cities = ["Bergen", "Oslo", "Stavanger", "Kautokeino"]
+fewer_cities = cities[0:3]
+print(fewer_cities)
+```
+
+Det finnes mange, mange flere listeoperasjoner enn de som er nevnt her.
 
 ## Import
 En modul er en fil med Python-kode. Vi kan importere moduler og benytte oss av innholdet. Her er et eksempel hvor vi benytter oss av kode fra modulene `random` og `time`.
