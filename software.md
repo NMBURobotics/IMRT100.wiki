@@ -14,7 +14,7 @@ todo
 
 ## Selvkjørende robot
 todo
-
+-->
 ## Fjernstyrt robot
 Raspberry Pi 3 modell B-maskinen på IMRT-roboten kommer med Bluetooth out-of-the-box, altså kan du, for eksempel, pare telefonen din med roboten. I dette kurset skal vi bruke [Blue Dot](https://bluedot.readthedocs.io/en/latest/index.html) til å fjernstyre roboten. Her har vi laget en kort tutorial for å komme i gang med Blue Dot.
 
@@ -29,4 +29,3 @@ Nå er du klar til å pare telefon og robot.
 * Gratulerer, du er nå klar til å kjøre. Send kommandoer ved å trykke på den blå dotten på telefonen din
 )
 
--->
