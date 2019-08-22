@@ -1,4 +1,4 @@
-Eksempelkode finner du [her](https://github.com/NMBURobotics/IMRT100/tree/master/python/basics).
+Eksempelkode finner du [her](https://github.com/NMBURobotics/IMRT100/tree/master/python/raspi).
 
 ## Python
 Grunnleggende Python-eksempler finner du i [basic_python_examples.py](https://github.com/NMBURobotics/IMRT100/blob/master/python/basics/basic_python_examples.py)
