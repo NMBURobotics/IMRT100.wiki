@@ -29,12 +29,12 @@ git commit -m "<forklar endringer med en linje her>"   # commit endringene
 ```
 
 ### Push endringer
-Når du vil lagre _commitede_ endringer til github bruker du `push`
+Når du vil laste opp _commitede_ endringer til github bruker du `push`
 ```bash
 cd ~/IMRT100                                           # naviger til IMRT100-mappen
 git push origin master                                 # push endringene dine til github
 ```
-Slå inn github-brukernavn og passord når du blir bedt om dette. Når skal endringene være å finne i forken din på github.
+Slå inn github-brukernavn og passord når du blir bedt om dette. Nå skal endringene være å finne i forken din på github.
 
 ### Pull endringer
 Om du har pushet endringer til repoet ditt via en annen maskin eller via github, kan du hente endringene ved å bruke `pull`
