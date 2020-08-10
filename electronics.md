@@ -1,5 +1,8 @@
 ## Systemoversikt
 Her er en skjematisk oversikt som viser oppbygningen av robotens sensor-, aktuator- og styringssystemer.
+\
+\
+\
 ![systemoversikt](https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/systemoversikt_2020.png)
 
 
