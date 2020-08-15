@@ -8,4 +8,4 @@ Monteringsanvisning for DIN-hus til Raspberry Pi finner du [her](https://docs-em
 
 Monteringsanvisning for Raspberry Pi og skjerm finner du [her](https://docs.rs-online.com/516e/0900766b81446707.pdf).
 
-[![Monteringsanvisning](https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/sammenstilling-forside.png)](https://github.com/NMBURobotics/IMRT100/wiki/files/manuals/2020__sammenstilling__mini.pdf)
+[![Monteringsanvisning](https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/2020__sammenstilling__mini__front.png)](https://github.com/NMBURobotics/IMRT100/wiki/files/manuals/2020__sammenstilling__mini.pdf)
