@@ -36,7 +36,7 @@ Kommentarer ignoreres av tolkingsprogrammet som tolker koden din når du kjører
 
 
 ## Datatyper, variabler og matte
-I python behøver vi ikke å deklarere datatypen til en variabel før vi bruker den. Sriver vi `a=4`, er `a` et heltall. Skriver vi `a=4.0` (eventuelt `a=4.`), er `a` et desimaltall. Skriver vi `a="hurra!"` (eventuelt `a='hurra!'`), er `a` en streng (tekst-variabel). Skriver vi `a=[1,3,5,2]`, er `a` en liste med tall, osv.
+I python behøver vi ikke å deklarere datatypen til en variabel før vi bruker den. Skriver vi `a=4`, er `a` et heltall. Skriver vi `a=4.0` (eventuelt `a=4.`), er `a` et desimaltall. Skriver vi `a="hurra!"` (eventuelt `a='hurra!'`), er `a` en streng (tekst-variabel). Skriver vi `a=[1,3,5,2]`, er `a` en liste med tall, osv.
 
 Matte kan for eksempel se slik ut:
 
