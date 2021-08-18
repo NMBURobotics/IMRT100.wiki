@@ -17,5 +17,5 @@ Dette er en tentativ plan som fortløpende tilpasses etter behov. G1 = Gruppe 1,
 \
 \
 \
-![Uke35](https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/forklaring_plan.png)
+ <!-- ![Uke35](https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/forklaring_plan.png) -->
 
