@@ -4,7 +4,7 @@ Plater som skal laserkuttes skal sendes på e-post til [Mikkel](https://www.nmbu
 ## Plan for IMRT100-prosjekt
 
 Dette er en tentativ plan som fortløpende tilpasses etter behov.
-# G1 = Gruppe 1, G2 = Gruppe 2 osv.
+<!-- G1 = Gruppe 1, G2 = Gruppe 2 osv. -->
 
 [![Uke33](https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/uke33.png)](https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/uke33.png)
 \
