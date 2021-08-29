@@ -5,7 +5,7 @@ Raspberry Pi er en fullverdig datamaskin. Den er ikke rå på prosesseringskraft
 
 Figuren nedenfor viser mer eller mindre nyttig nøkkelinfo:
 
-![Raspberry Pi](https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/raspi_info.png)
+![Raspberry Pi](https://github.com/NMBURobotics/IMRT100/wiki/files/pictures/raspi4_info.png)
 
 Om du tar en titt på en Raspberry Pi, vil du se at den har en lang, dobbel rekke med metallpinner. Mange av pinnene er såkalte GPIO-pinner (general-purpose input/output). GPIO-pinnene kan, for eksempel, brukes til input fra sensorer. GPIO-pinner kan også brukes til å styre enheter som transistorer og reléer (ulike former for "fjernstyrt" brytere), lys og aktuatorer, og til kommunikasjon med andre enheter.
 
