@@ -16,7 +16,7 @@ Kursets hovedmål er at du skal bli kjent med robotikklinjen, med forelesere og 
 
 
 ## Prosjektoppgave
-Du skal sammen med gruppen din bygge og programmere en mobil robot. Dere skal også skrive en rapport.
+Du skal sammen med gruppen din bygge og programmere en mobil robot.
 
 Roboten skal:
 * Kunne fjernstyres ved hjelp av en mobiltelefon
