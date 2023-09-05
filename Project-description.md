@@ -1,7 +1,7 @@
 # IMRT100 - Prosjektoppgave
 
 ## Bakgrunn
-Robotikk handler om samspill mellom maskinvare og programvare, og befinner seg i skjæringspunktet mellom en rekke ulike ingeniørdisipliner. Som robotingeniør vil du få bryne deg på problemer innen elektronikk, mekanisk design, kybernetikk, innebygde systemer og programvaredesign. God forståelse innen emner som dette vil gjøre deg i stand til å identifisere og løse problemer knyttet til robotsystemer, og være til hjelp når du designer nye slike systemer fra bunnen av.
+Robotikk handler om samspill mellom maskinvare og programvare, og befinner seg i skjæringspunktet mellom en rekke ulike ingeniørdisipliner. Som robotingeniør vil du få bryne deg på problemer innen elektronikk, mekanisk design, kybernetikk, innebygde systemer og programvaredesign. God forståelse innen emner som dette vil gjøre deg i stand til å identifisere og løse problemer knyttet til robotsystemer, og være til hjelp når du designer slike systemer fra bunnen av.
 
 Anvendt robotikk ved NMBU har som mål å gi deg den brede kompetansen som kreves når man jobber med roboter i den virkelige verden. Du vil derfor finne et vidt spekter av fag på studieplanen din, og du vil jobbe med både teoretiske og praktiske problemer innen ulike fagområder. 
 
