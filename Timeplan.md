@@ -5,5 +5,6 @@ Plater som skal laserkuttes skal sendes på e-post til [Mikkel](https://www.nmbu
 
 Dette er en tentativ plan for 2024 som fortløpende tilpasses etter behov.
 
-![IMRT100_timeplan_2024](https://github.com/user-attachments/assets/3c42119b-c060-468a-acf1-f2b2ef2b9134)
+![IMRT100_timeplan_2024](https://github.com/user-attachments/assets/3bf09bbd-9d01-4d03-9af4-e7ffc8884a09)
+
 ![IMRT100_timeplan_2024_forklaring](https://github.com/user-attachments/assets/379524ee-bdc3-46f1-9fbd-02991c610c69)
