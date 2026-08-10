@@ -19,7 +19,7 @@ Kursets hovedmål er at du skal bli kjent med robotikklinjen, med forelesere og 
 Du skal sammen med gruppen din bygge og programmere en mobil robot.
 
 Roboten skal:
-* Kunne fjernstyres ved hjelp av en mobiltelefon
+* Kunne fjernstyres ved hjelp av konsoll-kontroller
 * Kunne kjøre rundt på egenhånd uten å kollidere
 * Ha et tilsiktet estetisk uttrykk
 
