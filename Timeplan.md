@@ -1,4 +1,4 @@
-Plater som skal laserkuttes skal sendes på e-post til [Mikkel](https://www.nmbu.no/ans/mikkel.einvik.stryker) (mikkel.einvik.stryker@nmbu.no) i Dxf-format mandag 22/8 kl. 8:15 Merk e-posten "IMRT100 Laser Gruppe X". Dere behøver ikke å sende umodifiserte plater.
+Plater som skal laserkuttes skal sendes på e-post til [Mikkel](https://www.nmbu.no/ans/mikkel.einvik.stryker) (mikkel.einvik.stryker@nmbu.no) i Dxf-format. Merk e-posten "IMRT100 Laser Gruppe X". Dere behøver ikke å sende umodifiserte plater.
 
 
 ## Plan for IMRT100-prosjekt
