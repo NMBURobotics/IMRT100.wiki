@@ -2,6 +2,12 @@
 
 I IMRT100 skal vi prøve oss på litt mekanisk design. Vi skal ikke gå i dybden, men lære nok til å kunne gjøre små modifikasjoner av deler vi skal produsere til IMRT-robotene våre.
 
+Vi har gått over til Onshape fra Solidworks.
+Her er modellen på onshape:
+[https://cad.onshape.com](https://cad.onshape.com/documents/64406ab61f99b296527bad7f/w/f89217571036ee7918f393cb/e/3167aebd0a068002f7f150ce?renderMode=0&uiState=6a799b8ffe787d96acdcbcf6)
+
+Her er de tidligere veiledningene til Solidworks:
+
 Vi har laget noen videoer som viser noen av de viktigste funksjonene i Solidworks
 
 ## Topplate til IMRT100-robot
